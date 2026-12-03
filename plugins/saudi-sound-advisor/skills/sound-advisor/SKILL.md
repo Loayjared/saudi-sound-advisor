@@ -62,6 +62,9 @@ Always end with this exact card. Every line is required; write "ما تحققت"
 * Does every price have a store, URL and today's date?
 * Any PA speaker whose published low end is above about 50 Hz (−10 dB): did you say a sub is needed for shilat and bass heavy music, instead of saying it is enough?
 * Did you name the exact TV connection path (eARC, optical or headphone out) and the converter it needs, with its price or "ما تحققت"?
+* Simplest signal chain: before adding a mixer or extra box, check whether the pick already has the needed inputs (built in mixer channels, RCA or XLR inputs, link out to a second speaker). Add only what is truly missing and say why.
+* Alternatives priced fairly: check the same alternative in at least eXtra, Jarir, noon and Amazon.sa before quoting one store's price.
+* Accessories: prefer Saudi stores; a US or UAE shipped item is tagged استيراد.
 * Is every card line present?
 
 ## Hard rules (apply across the chain)
