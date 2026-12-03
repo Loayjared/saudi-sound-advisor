@@ -1,0 +1,16 @@
+{
+  "name": "saudi-sound-advisor",
+  "owner": {
+    "name": "Loay"
+  },
+  "metadata": {
+    "description": "مستشار صوت سعودي: نظام الصوت المناسب لأي مكان بأسعار حية"
+  },
+  "plugins": [
+    {
+      "name": "saudi-sound-advisor",
+      "source": "./plugins/saudi-sound-advisor",
+      "description": "مستشار صوت سعودي بأسعار حية ولجنة خبراء"
+    }
+  ]
+}
