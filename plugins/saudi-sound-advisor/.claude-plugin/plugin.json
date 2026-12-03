@@ -1,7 +1,15 @@
 {
   "name": "saudi-sound-advisor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "مستشار صوت سعودي: يختار نظام الصوت المناسب لأي مكان (شقة، فيلا، مجلس، استراحة، بيت شعر، مزرعة) بأسعار حية من المتاجر السعودية، مع لجنة خبراء ومحكم.",
-  "author": { "name": "Loay" },
-  "keywords": ["audio", "soundbar", "home-theater", "saudi", "majlis"]
+  "author": {
+    "name": "Loay"
+  },
+  "keywords": [
+    "audio",
+    "soundbar",
+    "home-theater",
+    "saudi",
+    "majlis"
+  ]
 }

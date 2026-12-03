@@ -22,6 +22,10 @@ The Brief and the system families plus search minimums from venue-acoustics. If 
 
 ## Evidence rules
 
+* Saudi sources first, prices in SAR. A store outside Saudi Arabia (UAE, US, etc) is allowed only as an import option: convert to SAR, add shipping and customs if shown, and tag "استيراد، بدون ضمان محلي". Never present a foreign currency price as the main price.
+* If the same product shows different prices or availability across sources (for example 3,999 in one store and 4,499 "coming soon" in another), show both and use the lowest price that is actually in stock today.
+* Every price is checked today. If only an older price is found, tag it with its date and "قديم".
+
 * No price without URL and date checked (today's date).
 * If the page shows a different price than search, use the page and note it.
 * If two stores disagree, show both.

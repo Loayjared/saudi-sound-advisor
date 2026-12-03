@@ -7,6 +7,13 @@ description: Runs an evidence check and an expert committee with an independent 
 
 Decide, don't dazzle. The committee exists to find reasons the obvious pick could be wrong, then commit to one answer.
 
+## 0. Compare families before products
+
+Before choosing products, take the best candidate from EACH viable system family (for example soundbar system, party speaker, PA pair, AVR) and compare them head to head on this venue. State in one line why the losing families lost. This keeps the answer stable: the same request should reach the same family every time. Decision anchors:
+* Speech clarity at the farthest and side seats, and coverage of all seats, outrank bass and features.
+* Count daily usability honestly: one remote via the TV beats a mixer and converters for people who just want to watch the match. If the pick needs a mixer or converter, say it is the main compromise.
+* Claimed low bass on PA speakers without a sub: check the published -10 dB point; above about 50 Hz means a sub is needed for shilat and bass heavy music.
+
 ## 1. Evidence check (per finalist, max 4)
 
 Search for independent measurements and reviews (RTINGS first for soundbars, then reputable reviewers; Audioholics, SoundStage, What Hi-Fi and similar for receivers and speakers; manufacturer data for PA, tagged as claims). Use `references/evidence-rules.md`.
@@ -29,17 +36,22 @@ The judge reads everything and:
 * If differences are within measurement noise, says "تعادل" and decides on price, warranty, or convenience.
 * If no option fits, says so and gives the nearest fix (raise budget by X, drop requirement Y, or fix the room first).
 
-## 4. Output to the person (keep it to one screen)
+## 4. Output to the person (one screen, every field mandatory)
 
 ```
-الأنسب لك: Model، السعر، المتجر (رابط)
+الأنسب لك: Model، السعر، المتجر (رابط)، تاريخ السعر
+التكلفة الكاملة: كل قطعة لازمة (سماعات، ستاندات، كيابل، محول، ميكسر، ضمان) بسعر سعودي أو "ما تحققت"، والمجموع مقابل الميزانية
 ليش: 3 أسباب بلغة بسيطة
+ليش مو النوع الثاني: سطر واحد لكل نوع خسر
 أهم تنازل: …
+أكبر خطر: … وكيف تكتشفه بسرعة
 أرخص: … | أقوى: …
-وش يقلب القرار: …
-الثقة: …
+وش يقلب القرار: إجابة أو إجابتين لو تغيرت يتغير الاختيار
+الثقة: عالية / متوسطة / منخفضة، والسبب
 اختبره خلال فترة الاسترجاع: 3 اختبارات حسب مكانه
 ```
+
+Do not produce a long research report unless the person asks for one.
 
 Committee details go after this, collapsed into a short section, only if the person wants them.
 
