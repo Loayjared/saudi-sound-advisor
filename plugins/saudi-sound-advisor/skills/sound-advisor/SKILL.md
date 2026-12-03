@@ -68,6 +68,8 @@ Always end with this exact card. Every line is required; write "ما تحققت"
 * Accessories: run at least one Saudi store search for each accessory (converter, cables, stands, Bluetooth receiver) and price it. Use "ما تحققت" only after a real search failed.
 * "أرخص" and "أقوى" must each have a confirmed Saudi price. If none is found, choose another option that has one, or say there is no confirmed cheaper option.
 * Warranty: state years only if the Saudi agent's page or support confirms it; otherwise write "تأكد من الوكيل".
+* If "أقوى" fits the budget (full system cost) and fixes the "أكبر خطر", either make it the pick or state the concrete reason it is not (weight, size, portability, noise, availability).
+* Do not offer an option whose key specs you could not verify; replace it or label it clearly as unverified and not recommended.
 * Is every card line present?
 
 ## Hard rules (apply across the chain)
