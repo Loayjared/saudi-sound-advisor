@@ -70,6 +70,10 @@ Always end with this exact card. Every line is required; write "ما تحققت"
 * Warranty: state years only if the Saudi agent's page or support confirms it; otherwise write "تأكد من الوكيل".
 * If "أقوى" fits the budget (full system cost) and fixes the "أكبر خطر", either make it the pick or state the concrete reason it is not (weight, size, portability, noise, availability).
 * Do not offer an option whose key specs you could not verify; replace it or label it clearly as unverified and not recommended.
+* Size ladder: for the chosen product, always check the next size down and up in the same series at the same Saudi store (for example 10", 12", 15"), and use them for "أرخص" or "أقوى" when they fit.
+* Accessories: prefer the cheapest Saudi listing (amazon.sa, noon, eXtra, Jarir, the agent) over import sites like desertcart; if only an import is found, tag it.
+* No foreign currency in the card: convert AED or USD to SAR, tag "استيراد".
+* Write for a non technical friend: explain specs in plain Arabic, do not paste raw spec sheet strings.
 * Is every card line present?
 
 ## Hard rules (apply across the chain)
