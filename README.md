@@ -15,7 +15,7 @@
 ## التركيب
 
 1. في Claude: الإعدادات ← Capabilities، وفعّل **Code execution and file creation** و**Web search**.
-2. Customize ← Plugins ← **Add** ← **Add marketplace**، واكتب: `OWNER/saudi-sound-advisor`
+2. Customize ← Plugins ← **Add** ← **Add marketplace**، واكتب: `Loayjared/saudi-sound-advisor`
 3. ثبّت **saudi-sound-advisor**، وفعّل **Sync automatically** عشان توصلك التحديثات.
 
 أو حمّل ملف `.plugin` وارفعه من Customize ← Plugins ← Add ← Upload plugin.
