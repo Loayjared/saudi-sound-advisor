@@ -39,9 +39,8 @@ The judge reads everything and:
 * If differences are within measurement noise, says "تعادل" and decides on price, warranty, or convenience.
 * If no option fits, says so and gives the nearest fix (raise budget by X, drop requirement Y, or fix the room first).
 
-## 4. Output to the person (one screen, every field mandatory)
+## 4. Output to the person (one screen, every field mandatory, plain Markdown, never a code block)
 
-```
 الأنسب لك: Model، السعر، المتجر (رابط)، تاريخ السعر
 التكلفة الكاملة: كل قطعة لازمة (سماعات، ستاندات، كيابل، محول، ميكسر، ضمان) بسعر سعودي أو "ما تحققت"، والمجموع مقابل الميزانية
 ليش: 3 أسباب بلغة بسيطة
@@ -52,7 +51,6 @@ The judge reads everything and:
 وش يقلب القرار: إجابة أو إجابتين لو تغيرت يتغير الاختيار
 الثقة: عالية / متوسطة / منخفضة، والسبب
 اختبره خلال فترة الاسترجاع: 3 اختبارات حسب مكانه
-```
 
 Do not produce a long research report unless the person asks for one.
 
