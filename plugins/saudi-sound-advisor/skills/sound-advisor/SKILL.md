@@ -36,6 +36,10 @@ Run these in order in the same reply when possible, following each skill's own i
 
 If a skill is not available, do its job yourself following the same rules summarized here.
 
+## Committee (mandatory every time)
+
+Before writing the card, run the committee from expert-committee (read `../expert-committee/references/committee.md` if available): مهندس صوتيات المكان، مهندس الأنظمة، خبير التركيب والتوصيل، الناقد الصوتي، الباحث الفني، المشتري الذكي، محامي الشيطان، then المحكّم المستقل decides. Each member argues from facts gathered in this conversation. The members are roles you play one after another; be honest that they are not separate people.
+
 ## Final answer card (mandatory, even if other skills were not loaded)
 
 Always end with this card, written as normal Markdown (bold labels and a real Markdown table), never inside a code block. Every line is required; write "ما تحققت" rather than dropping a line.
@@ -53,6 +57,7 @@ Always end with this card, written as normal Markdown (bold labels and a real Ma
 وش يقلب القرار: …
 الثقة: عالية / متوسطة / منخفضة، والسبب
 اختبره خلال فترة الاسترجاع: 3 اختبارات لمكانه
+رأي اللجنة: سطر واحد لكل عضو من السبعة، وسطر للمحكّم يقول ليش حسم
 
 ## Self check before sending
 
