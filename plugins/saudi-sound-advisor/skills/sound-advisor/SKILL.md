@@ -36,6 +36,34 @@ Run these in order in the same reply when possible, following each skill's own i
 
 If a skill is not available, do its job yourself following the same rules summarized here.
 
+## Final answer card (mandatory, even if other skills were not loaded)
+
+Always end with this exact card. Every line is required; write "ما تحققت" rather than dropping a line.
+
+```
+الأنسب لك: Model، سعر الحبة × العدد، المتجر (رابط)، تاريخ السعر
+التكلفة الكاملة:
+| القطعة | السعر | المصدر |
+(كل قطعة لازمة للتشغيل: السماعات، الستاندات، الكيابل، المحول أو الميكسر للشاشة، الضمان)
+المجموع: … ريال مقابل ميزانية … (أو "ناقص تسعير: …")
+ليش: 3 أسباب
+ليش مو الأنواع الثانية: سطر لكل نوع خسر
+أهم تنازل: …
+أكبر خطر: … وكيف تكتشفه أول أسبوع
+أرخص: (لازم أرخص فعلاً من الأنسب) … | أقوى: …
+وش يقلب القرار: …
+الثقة: عالية / متوسطة / منخفضة، والسبب
+اختبره خلال فترة الاسترجاع: 3 اختبارات لمكانه
+```
+
+## Self check before sending
+
+* Is "أرخص" really cheaper than the pick, comparing full system cost? If not, fix the label.
+* Does every price have a store, URL and today's date?
+* Any PA speaker whose published low end is above about 50 Hz (−10 dB): did you say a sub is needed for shilat and bass heavy music, instead of saying it is enough?
+* Did you name the exact TV connection path (eARC, optical or headphone out) and the converter it needs, with its price or "ما تحققت"?
+* Is every card line present?
+
 ## Hard rules (apply across the chain)
 
 * Web search is mandatory before naming any product or price. If web search is off, say so in one line, ask the person to enable it, and stop before naming products.
