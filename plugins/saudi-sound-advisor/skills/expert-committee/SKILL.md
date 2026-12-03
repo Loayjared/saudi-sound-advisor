@@ -12,6 +12,9 @@ Decide, don't dazzle. The committee exists to find reasons the obvious pick coul
 Before choosing products, take the best candidate from EACH viable system family (for example soundbar system, party speaker, PA pair, AVR) and compare them head to head on this venue. State in one line why the losing families lost. This keeps the answer stable: the same request should reach the same family every time. Decision anchors:
 * Speech clarity at the farthest and side seats, and coverage of all seats, outrank bass and features.
 * Count daily usability honestly: one remote via the TV beats a mixer and converters for people who just want to watch the match. If the pick needs a mixer or converter, say it is the main compromise.
+* TV connection reality: most current TVs have only HDMI eARC, optical and sometimes a headphone jack, no RCA analog out. If the pick has no eARC or optical input, name the exact converter needed (optical or eARC to analog), price it, and count it as a usability compromise.
+* Compare cash prices only. Never compare an installment plan total with a cash price.
+* Warranty claims (extended warranty programs, years) must be confirmed for Saudi Arabia on the agent's Saudi page; otherwise tag "تأكد من الوكيل".
 * Claimed low bass on PA speakers without a sub: check the published -10 dB point; above about 50 Hz means a sub is needed for shilat and bass heavy music.
 
 ## 1. Evidence check (per finalist, max 4)
