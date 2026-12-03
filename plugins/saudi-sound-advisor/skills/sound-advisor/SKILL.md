@@ -38,9 +38,8 @@ If a skill is not available, do its job yourself following the same rules summar
 
 ## Final answer card (mandatory, even if other skills were not loaded)
 
-Always end with this exact card. Every line is required; write "ما تحققت" rather than dropping a line.
+Always end with this card, written as normal Markdown (bold labels and a real Markdown table), never inside a code block. Every line is required; write "ما تحققت" rather than dropping a line.
 
-```
 الأنسب لك: Model، سعر الحبة × العدد، المتجر (رابط)، تاريخ السعر
 التكلفة الكاملة:
 | القطعة | السعر | المصدر |
@@ -54,7 +53,6 @@ Always end with this exact card. Every line is required; write "ما تحققت"
 وش يقلب القرار: …
 الثقة: عالية / متوسطة / منخفضة، والسبب
 اختبره خلال فترة الاسترجاع: 3 اختبارات لمكانه
-```
 
 ## Self check before sending
 
@@ -74,6 +72,9 @@ Always end with this exact card. Every line is required; write "ما تحققت"
 * Accessories: prefer the cheapest Saudi listing (amazon.sa, noon, eXtra, Jarir, the agent) over import sites like desertcart; if only an import is found, tag it.
 * No foreign currency in the card: convert AED or USD to SAR, tag "استيراد".
 * Write for a non technical friend: explain specs in plain Arabic, do not paste raw spec sheet strings.
+* Never drop a system family for "no Saudi price" until you have searched the Saudi agents and pro audio stores in ksa-market-scout's store list (for example adawliahshop.com for Yamaha). Report which stores you searched.
+* Labels: "أقوى" must be stronger in the dimension that matters for this person (coverage, output, bass); "أرخص" must be cheaper in full system cost. Never call a cheaper or weaker option "أقوى".
+* Close call: if two families are within a small margin, say "قرار متقارب", give the single question that decides it, and still pick one using this order: coverage and speech clarity, then daily simplicity, then bass, then price.
 * Is every card line present?
 
 ## Hard rules (apply across the chain)

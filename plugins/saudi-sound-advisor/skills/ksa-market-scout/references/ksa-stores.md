@@ -24,6 +24,8 @@ Search with the store name plus model, or use site: queries.
 * jbl / harman official KSA distributor pages
 
 ## Pro audio and PA
+* adawliahshop.com (Al Dawliah, Yamaha agent in Saudi Arabia; also Bose)
+* djcornerksa.com (DJ Corner KSA, pro audio)
 * Search: "سماعات احترافية الرياض", "pro audio Saudi Arabia", brand + "Saudi distributor" (for example Yamaha, JBL Professional, RCF, Electro-Voice, Bose Professional).
 * Local rentals for events: search "تأجير سماعات" + city.
 
