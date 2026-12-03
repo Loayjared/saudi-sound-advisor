@@ -65,6 +65,9 @@ Always end with this exact card. Every line is required; write "ما تحققت"
 * Simplest signal chain: before adding a mixer or extra box, check whether the pick already has the needed inputs (built in mixer channels, RCA or XLR inputs, link out to a second speaker). Add only what is truly missing and say why.
 * Alternatives priced fairly: check the same alternative in at least eXtra, Jarir, noon and Amazon.sa before quoting one store's price.
 * Accessories: prefer Saudi stores; a US or UAE shipped item is tagged استيراد.
+* Accessories: run at least one Saudi store search for each accessory (converter, cables, stands, Bluetooth receiver) and price it. Use "ما تحققت" only after a real search failed.
+* "أرخص" and "أقوى" must each have a confirmed Saudi price. If none is found, choose another option that has one, or say there is no confirmed cheaper option.
+* Warranty: state years only if the Saudi agent's page or support confirms it; otherwise write "تأكد من الوكيل".
 * Is every card line present?
 
 ## Hard rules (apply across the chain)
